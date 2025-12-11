@@ -1,0 +1,14 @@
+# Ignore Power BI binaries if you prefer not to store them
+*.pbix
+*.pbit
+
+# Typical temp and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+
+# Node / python env (if you add scripts)
+node_modules/
+venv/
+__pycache__/
